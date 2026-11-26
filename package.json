@@ -1,0 +1,11 @@
+{
+  "description": "One Line to Get Your Agent Deleted \u2014 a dark, funny agent confession (make.fun bounty entry)",
+  "license": "MIT",
+  "main": "main.ts",
+  "name": "u-pucuys-one-line-to-get-your-agent-deleted-a743ceb0",
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
